@@ -1,0 +1,220 @@
+@font-face {
+  font-family: "ROCK";
+  src: url("Rocks.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "ROCKSTAR";
+  src: url("rockstar.ttf");
+}
+@font-face {
+  font-family: "SHINYDAY";
+  src: url("Shinyday.ttf");
+}
+
+@font-face {
+  font-family: "Alex Brush";
+  src: url("AlexBrush-Regular.ttf") format("truetype");
+}
+
+/*----------------ESTILOS GENERALES-----------------*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+h1 {
+  font-family: "ROCK";
+  font-size: 75px;
+}
+
+header,
+footer {
+  background-color: #e3e3e3;
+}
+
+/*-------------------HEADER-------------------------*/
+header {
+  border-bottom: 3px solid rgb(75, 75, 75);
+  padding-left: 25px;
+}
+
+/*---------------------SECCIÓN INTRO-------------------------*/
+
+#intro {
+  display: grid;
+  grid-template-rows: auto auto auto auto;
+  gap: 10px;
+  font-size: 22px;
+}
+
+#intro div {
+  padding: 15px;
+}
+
+#intro span {
+  font-weight: bolder;
+  color: rgb(121, 0, 0);
+}
+
+#form {
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  justify-items: center;
+  gap: 11px;
+  align-items: center;
+}
+
+label {
+  font-size: 22px;
+  width: fit-content;
+  text-align: center;
+}
+select,
+input,
+button {
+  border: 2px solid rgb(39, 2, 2);
+  border-radius: 5px;
+  padding: 6px;
+  color: rgb(121, 0, 0);
+  font-weight: bolder;
+  height: 40px;
+}
+input::placeholder {
+  color: rgb(121, 0, 0);
+  font-weight: bolder;
+}
+
+button {
+  display: block;
+  width: 250px;
+  margin: auto;
+  background-color: rgb(223, 197, 197);
+  color: rgb(59, 39, 39);
+}
+button:hover {
+  background-color: whitesmoke;
+  color: #292929;
+  cursor: pointer;
+}
+#parrafoVacio {
+  text-align: center;
+  font-size: 35px;
+  color: rgb(121, 0, 0);
+  text-shadow: 1px 1px 10px rgb(134, 99, 99);
+}
+/*------- FORMULARIO---------*/
+
+label {
+  display: block;
+}
+
+/*---------------------SECCIÓN SLIDER-------------------------*/
+#slider {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  border-top: 4px solid #303030;
+  border-bottom: 4px solid #303030;
+}
+
+#imagenes {
+  display: grid;
+  grid-template-columns: repeat(10, 50%);
+  grid-template-rows: 250px;
+  animation: slider 40s linear infinite;
+  position: relative;
+  z-index: 1;
+}
+.imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-left: 4px solid #303030;
+}
+@keyframes slider {
+  from {
+    right: 0%;
+  }
+  98% {
+    right: 400%;
+  }
+  to {
+    right: 0%;
+  }
+}
+
+.texto {
+  background-image: url("https://estaciondelsiglo.net/wp-content/uploads/2024/07/metallica.jpg");
+  display: grid;
+  place-items: center;
+  height: 250px;
+}
+.texto p {
+  transform: rotate(-25deg);
+  text-shadow: 1px 1px 0px red, -1px -1px 0px blue;
+  font-family: "ROCKSTAR";
+  font-weight: bolder;
+  font-size: 40px;
+  text-align: center;
+  opacity: 85%;
+
+  color: whitesmoke;
+}
+
+/*--------------------SECCION RESULTADOS -------------*/
+
+.cajaResultados {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 20px;
+}
+
+.estiloArticle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 15px;
+  border: 1px solid rgba(195, 41, 41, 0.2);
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+  border-radius: 7px;
+  background-color: rgb(223, 197, 197);
+}
+
+.estiloDiv {
+  display: grid;
+  grid-template-rows: 40px 28px 22px auto;
+  gap: 5px;
+}
+
+.elemH3 {
+  color: rgb(121, 0, 0);
+}
+
+.elemImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+/*-----------------FOOTER------------------*/
+
+footer {
+  border-top: 3px solid rgb(75, 75, 75);
+  padding-left: 25px;
+  margin-top: 30px;
+}

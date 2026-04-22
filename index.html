@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>The Rock Archive</h1>
+    </header>
+    <main>
+      <section id="intro">
+        <div>
+          <p>
+            Bienvenido a <span>The Rock Archive</span>, en donde podrás
+            encontrar la información sobre tus discos favoritos. Ingresá tu
+            búsqueda a continuación y que disfrutes de este paseo musical.
+            <br />La búsqueda está jerarquizada, por lo que la búsqueda de disco
+            estará por encima de la de artista, y la de artista por encima del
+            estilo.
+          </p>
+        </div>
+        <div id="form">
+          <label for="seleccion">Elegí una opción</label>
+
+          <select id="seleccion">
+            <option value="">-- Elegí un estilo o dejá vacío --</option>
+            <option value="rockProgresivo">Rock Progresivo</option>
+            <option value="metal">Metal</option>
+          </select>
+
+          <label for="nombreArtista">Ingrese el nombre del artista</label>
+          <input type="text" id="nombreArtista" placeholder="ARTISTA" />
+
+          <label for="nombreDisco">Ingrese el nombre del disco</label>
+          <input type="text" id="nombreDisco" placeholder="DISCO" />
+        </div>
+        <button onclick="buscarInfo()">¡Dame la info!</button>
+        <p id="parrafoVacio"></p>
+      </section>
+
+      <section id="slider">
+        <div id="imagenes">
+          <img
+            src="https://elnumeral.com/wp-content/uploads/2021/10/T57OJZIYINCLXN2OM6FAFBEBEM.jpg"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b273769a32367e8bb631560572fd"
+            class="imagen"
+          />
+          <img
+            src="https://nacionprogresiva.wordpress.com/wp-content/uploads/2019/02/in-absentia-by-porcupine-tree-cd-sep-2002-atlantic.jpg"
+            class="imagen"
+          />
+          <img
+            src="https://f4.bcbits.com/img/a0836319778_16.jpg"
+            class="imagen"
+          />
+          <img
+            src="https://f4.bcbits.com/img/a2282416566_16.jpg"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b273808846f0223d97d5963c420d"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b27326e6b6f666ef40b6b8365e3e"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b27349de1b4acdde02e84c6023b7"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b273c199494ba9ea2b73e9208f91"
+            class="imagen"
+          />
+          <img
+            src="https://i.scdn.co/image/ab67616d0000b273c34064a3c5e4a25892a091f3"
+            class="imagen"
+          />
+        </div>
+        <div class="texto">
+          <p>
+            The <br />
+            Rock and Metal<br />
+            Anthology
+          </p>
+        </div>
+      </section>
+      <section id="mostrarResultados"></section>
+    </main>
+    <footer>
+      <p>Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
